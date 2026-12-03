@@ -5,7 +5,7 @@
 Free · No ads · No account · Android 8.0+</p>
 
 <p align="center">
-  <a href="https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-arm64.apk"><b>⬇ Download Tutur 1.2.7 (APK, 36.0 MB)</b></a> ·
+  <a href="https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-arm64.apk"><b>⬇ Download Tutur 1.2.8 (APK, 36.0 MB)</b></a> ·
   <a href="https://github.com/fikriidn/Tutur-downloads/releases">All releases</a> ·
   <a href="#bahasa-indonesia">Bahasa Indonesia</a> · <a href="#中文">中文</a> · <a href="#العربية">العربية</a>
 </p>
@@ -46,15 +46,15 @@ Free · No ads · No account · Android 8.0+</p>
 
 | File | For | Size |
 |---|---|---|
-| [Tutur-1.2.7-arm64.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-arm64.apk) | Almost all phones and tablets (64-bit) | 36.0 MB |
-| [Tutur-1.2.7-32bit.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-32bit.apk) | Older / Android Go phones (32-bit) | 34.6 MB |
+| [Tutur-1.2.8-arm64.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-arm64.apk) | Almost all phones and tablets (64-bit) | 36.0 MB |
+| [Tutur-1.2.8-32bit.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-32bit.apk) | Older / Android Go phones (32-bit) | 34.6 MB |
 
 Google Play: coming soon. Every version is also listed under [Releases](https://github.com/fikriidn/Tutur-downloads/releases).
 
 **Install:** download the APK on your phone → open it → allow "Install unknown apps" for your browser
 when Android asks → Install. The offline dictionary is ready on first launch.
 
-**Verify (optional):** [SHA-256 checksums](download/SHA256SUMS-1.2.7.txt) · APK signing certificate SHA-256:
+**Verify (optional):** [SHA-256 checksums](download/SHA256SUMS-1.2.8.txt) · APK signing certificate SHA-256:
 `eb7e29b4e57c596680a8ff955d383e110e1ae4cf82252f15e51457609841c2d4`
 
 ### Features
@@ -85,8 +85,8 @@ No ads, no account, no trackers. Favourites and history never leave your phone. 
 **Tutur** adalah kamus Inggris ↔ Indonesia yang sederhana dan bisa dipakai tanpa internet.
 **Gratis, tanpa iklan, tanpa akun.**
 
-**Unduh:** [Tutur-1.2.7-arm64.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-arm64.apk) (hampir semua HP) ·
-[Tutur-1.2.7-32bit.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-32bit.apk) (HP lama / Android Go)
+**Unduh:** [Tutur-1.2.8-arm64.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-arm64.apk) (hampir semua HP) ·
+[Tutur-1.2.8-32bit.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-32bit.apk) (HP lama / Android Go)
 
 **Cara pasang:** unduh APK di HP → buka → izinkan "Instal aplikasi tidak dikenal" untuk browser saat
 diminta → Instal. Kamus langsung siap dipakai tanpa internet.
@@ -103,8 +103,8 @@ masuk otomatis.
 **Tutur** 是一款简洁的离线英语 ↔ 印尼语词典。
 **免费、无广告、无需注册账号。** 适用于 Android 8.0 及以上的手机和平板。
 
-**下载：** [Tutur-1.2.7-arm64.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-arm64.apk)（适用于绝大多数手机）·
-[Tutur-1.2.7-32bit.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-32bit.apk)（适用于旧款 / Android Go 手机）
+**下载：** [Tutur-1.2.8-arm64.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-arm64.apk)（适用于绝大多数手机）·
+[Tutur-1.2.8-32bit.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-32bit.apk)（适用于旧款 / Android Go 手机）
 
 **安装方法：** 在手机上下载 APK → 打开文件 → 按系统提示允许浏览器“安装未知应用” → 安装。首次打开即可离线使用。
 
@@ -121,8 +121,8 @@ masuk otomatis.
 **Tutur** قاموس إنجليزي ↔ إندونيسي بسيط يعمل دون اتصال بالإنترنت.
 **مجاني، بلا إعلانات، ولا يحتاج إلى حساب.** يعمل على هواتف وأجهزة Android اللوحية بالإصدار 8.0 فما فوق.
 
-**التنزيل:** <a href="https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-arm64.apk">Tutur-1.2.7-arm64.apk</a> (لمعظم الهواتف) ·
-<a href="https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.7-32bit.apk">Tutur-1.2.7-32bit.apk</a> (للهواتف القديمة / Android Go)
+**التنزيل:** <a href="https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-arm64.apk">Tutur-1.2.8-arm64.apk</a> (لمعظم الهواتف) ·
+<a href="https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.8-32bit.apk">Tutur-1.2.8-32bit.apk</a> (للهواتف القديمة / Android Go)
 
 **طريقة التثبيت:** نزّل ملف APK على الهاتف ← افتحه ← اسمح للمتصفح بـ«تثبيت تطبيقات غير معروفة» عند الطلب ← تثبيت.
 يصبح القاموس جاهزًا للاستخدام دون إنترنت من أول تشغيل.
