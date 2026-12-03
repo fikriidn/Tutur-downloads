@@ -14,8 +14,8 @@ Free. No ads. No account.</p>
 
 | File | For | Size |
 |---|---|---|
-| [Tutur-1.2.0-arm64.apk](../../releases/latest) | Almost all phones (64-bit) | 35.9 MB |
-| [Tutur-1.2.0-32bit.apk](../../releases/latest) | Older / Android Go phones (32-bit) | 34.5 MB |
+| [Tutur-1.2.0-arm64.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.0-arm64.apk) | Almost all phones (64-bit) | 35.9 MB |
+| [Tutur-1.2.0-32bit.apk](https://github.com/fikriidn/Tutur-downloads/raw/main/download/Tutur-1.2.0-32bit.apk) | Older / Android Go phones (32-bit) | 34.5 MB |
 
 Google Play: coming soon.
 
