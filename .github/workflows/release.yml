@@ -1,0 +1,39 @@
+# Publishes a GitHub Release (with the APKs and checksums attached) whenever new
+# APKs are committed to download/. The tag and notes come from the file names.
+name: release
+on:
+  push:
+    branches: [main]
+    paths: ["download/**", "release-notes/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write # create the tag and the release; nothing else
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          apk=$(ls download/Tutur-*-arm64.apk | sort -V | tail -1)
+          ver=$(basename "$apk" | sed -E 's/^Tutur-(.+)-arm64\.apk$/\1/')
+          echo "version: $ver"
+          files=(download/Tutur-"$ver"-*.apk download/SHA256SUMS-"$ver".txt)
+          (cd download && sha256sum -c "SHA256SUMS-$ver.txt")   # never publish a mismatching file
+          notes="release-notes/v$ver.md"
+          [ -f "$notes" ] || { echo "::error::missing $notes"; exit 1; }
+          if gh release view "v$ver" >/dev/null 2>&1; then
+            gh release upload "v$ver" "${files[@]}" --clobber
+            gh release edit "v$ver" --notes-file "$notes" --latest
+          else
+            gh release create "v$ver" "${files[@]}" --title "Tutur $ver" --notes-file "$notes" --latest --target "$GITHUB_SHA"
+          fi
