@@ -13,7 +13,7 @@ Free · No ads · No account · Android 8.0+</p>
 <p align="center">
   <img src="screenshots/phone/0-sambutan.png" width="200" alt="Welcome screen">
   <img src="screenshots/phone/2-cari-went.png" width="200" alt="Searching went shows it is the V2 of go">
-  <img src="screenshots/phone/3-detail-go.png" width="200" alt="Word page with IPA, Indonesian-style reading and V1–V3">
+  <img src="screenshots/phone/3-detail-eat.png" width="200" alt="Word page: eat · ate · eaten, IPA and Indonesian-style reading">
   <img src="screenshots/phone/4-terjemah-gaya.png" width="200" alt="One sentence in seven styles">
 </p>
 <p align="center">
@@ -25,7 +25,7 @@ Free · No ads · No account · Android 8.0+</p>
 
 ### Tablet
 <p align="center">
-  <img src="screenshots/tablet/tab10-2-detail-go.png" width="420" alt="10-inch tablet, word page">
+  <img src="screenshots/tablet/tab10-2-detail-eat.png" width="420" alt="10-inch tablet, word page">
   <img src="screenshots/tablet/tab10-1-beranda.png" width="420" alt="10-inch tablet, home with navigation rail">
 </p>
 <p align="center">
