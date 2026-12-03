@@ -37,7 +37,7 @@ APK signing certificate SHA-256: `eb7e29b4e57c596680a8ff955d383e110e1ae4cf82252f
 
 ## Privacy
 No ads, no account, no trackers. Favourites and history never leave your phone.
-Full policy: <https://fikriidn.github.io/Tutur-downloads/privacy.html>
+Full policy (Indonesian): [PRIVACY.md](PRIVACY.md)
 
 ## Data & credits
 Dictionary data from Wiktionary (CC BY-SA 4.0), Wordnet Bahasa (MIT), Princeton WordNet 3.0 and
