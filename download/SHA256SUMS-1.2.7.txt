@@ -1,0 +1,2 @@
+ef125d6b1fdef5a24b490ebd208a9a053cca5ce1572c435b35bf9baae09f481e  Tutur-1.2.7-32bit.apk
+d026d500038ccebfd5333711bf2d2def8e36b7b3bd4c4c19a2f2389656ee1251  Tutur-1.2.7-arm64.apk

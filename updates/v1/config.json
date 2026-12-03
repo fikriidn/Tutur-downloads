@@ -1,3 +1,5 @@
 {
-  "ai_url": "https://tutur-ai.fikriidn.workers.dev/"
+  "ai_url": "https://tutur-ai.fikriidn.workers.dev/",
+  "app_version": "1.2.7",
+  "app_url": "https://github.com/fikriidn/Tutur-downloads/releases/latest"
 }
