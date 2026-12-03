@@ -28,6 +28,9 @@ Free · No ads · No account · Android 8.0+</p>
   <img src="screenshots/phone/12-kata-indonesia-belajar.png" width="200" alt="Indonesian word belajar shows study · learn with V1–V3">
 </p>
 
+### Promo video
+[16:9 (YouTube)](promo/Tutur-Promo-16x9.mp4) · [9:16 (Reels / TikTok / Shorts)](promo/Tutur-Promo-9x16.mp4) · [1:1 (feed)](promo/Tutur-Promo-1x1.mp4) — 31 seconds, made from the real app screens.
+
 ### Tablet
 <p align="center">
   <img src="screenshots/tablet/tab10-2-detail-eat.png" width="420" alt="10-inch tablet, word page">
